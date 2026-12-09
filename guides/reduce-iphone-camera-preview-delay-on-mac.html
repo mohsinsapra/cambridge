@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reduce iPhone Camera Preview Lag on Your Mac</title>
+<meta name="description" content="Laggy iPhone camera preview on your Mac? Why delay happens and how to reduce it: USB vs Wi-Fi, 5 GHz, preview load, and recording on the phone.">
+<link rel="canonical" href="https://mohsin.se/cambridge/guides/reduce-iphone-camera-preview-delay-on-mac.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0B1020" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F6F8FC" media="(prefers-color-scheme: light)">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="../css/style.css?v=8">
+<link rel="stylesheet" href="../css/guide.css">
+<meta property="og:title" content="Reduce iPhone Camera Preview Lag on Your Mac">
+<meta property="og:description" content="Laggy iPhone camera preview on your Mac? Why delay happens and how to reduce it: USB vs Wi-Fi, 5 GHz, preview load, and recording on the phone.">
+<meta property="og:url" content="https://mohsin.se/cambridge/guides/reduce-iphone-camera-preview-delay-on-mac.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://mohsin.se/cambridge/brand/logo/logomark-1024.png">
+<meta property="og:site_name" content="CamBridge">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reduce iPhone Camera Preview Lag on Your Mac">
+<meta name="twitter:description" content="Laggy iPhone camera preview on your Mac? Why delay happens and how to reduce it: USB vs Wi-Fi, 5 GHz, preview load, and recording on the phone.">
+<meta name="twitter:image" content="https://mohsin.se/cambridge/brand/logo/logomark-1024.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to reduce iPhone camera preview lag (latency) on your Mac",
+  "description": "Laggy iPhone camera preview on your Mac? Why delay happens and how to reduce it: USB vs Wi-Fi, 5 GHz, preview load, and recording on the phone.",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "author": {
+    "@type": "Person",
+    "name": "Mohsin Sapra"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CamBridge",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mohsin.se/cambridge/brand/logo/logomark-1024.png"
+    }
+  },
+  "mainEntityOfPage": "https://mohsin.se/cambridge/guides/reduce-iphone-camera-preview-delay-on-mac.html",
+  "image": "https://mohsin.se/cambridge/brand/logo/logomark-1024.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "CamBridge",
+      "item": "https://mohsin.se/cambridge/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://mohsin.se/cambridge/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "How to reduce iPhone camera preview lag (latency) on your Mac",
+      "item": "https://mohsin.se/cambridge/guides/reduce-iphone-camera-preview-delay-on-mac.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is USB or Wi-Fi faster for the preview?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "USB usually has less delay because there is no wireless link. A 5 GHz Wi-Fi network near the router is the next best choice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does preview delay affect my recorded video?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not when the app records on the iPhone. In CamBridge the file is recorded on the phone and the link carries only the live monitor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is my preview worse on 2.4 GHz?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 2.4 GHz band is crowded and slower for many homes. 5 GHz is usually better when you are close to the router."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will lowering resolution help?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A smaller preview is easier to send, so it can help in apps that let you change it. It does not change the quality of the recording when the phone records the file."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="CamBridge home">
+      <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M 68.4 31.3 A 26.4 26.4 0 1 0 68.4 68.7" fill="none" stroke="var(--accent)" stroke-width="10" stroke-linecap="round"/>
+        <path d="M 68.4 31.3 Q 84 50 68.4 68.7" fill="none" stroke="var(--accent-2)" stroke-width="6.5" stroke-linecap="round"/>
+        <circle cx="68.4" cy="31.3" r="6" fill="var(--accent-2)"/>
+        <circle cx="68.4" cy="68.7" r="6" fill="var(--accent-2)"/>
+        <circle cx="45.9" cy="50" r="9.5" fill="var(--ink)"/>
+      </svg>
+      <span class="brand-name">CamBridge</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+      <a href="../index.html#why">Why CamBridge</a>
+      <a href="../index.html#how-it-works">How it works</a>
+      <a href="../blog/" aria-current="page">Blog</a>
+      <a href="../index.html#faq">FAQ</a>
+      <a class="nav-cta" href="https://testflight.apple.com/join/Qc7sRP4t">Join the beta</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap guide">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">CamBridge</a> <span aria-hidden="true">/</span> <a href="index.html">Guides</a> <span aria-hidden="true">/</span> <span>Reduce preview delay</span></nav>
+<p class="eyebrow">Troubleshooting guide</p>
+<h1>How to reduce iPhone camera preview lag (latency) on your Mac</h1>
+<p class="byline">By Mohsin Sapra · Published December 9, 2026 · Updated December 9, 2026 · About 6 min read</p>
+<p class="lead-p">A delayed preview makes framing and timing feel wrong. You cannot get rid of all delay, but you can cut most of it with a few choices.</p>
+<aside class="quick" aria-label="Quick answer"><h2>Quick answer</h2><p>Use a USB cable if you can, use 5 GHz Wi&#8209;Fi close to the router if you cannot, close heavy apps and downloads, and judge the preview as a monitor only. If the file is recorded on the iPhone, as it is in CamBridge, preview delay does not change the recording quality.</p></aside>
+<h2 id="why">Why a preview has delay at all</h2>
+<p>Every wireless or wired preview does the same work: the phone captures a frame, compresses it, sends it, and the Mac decodes and draws it. Each step adds a little time. Streaming setups add more, because protocols such as SRT are built around a buffer that protects the picture from lost packets, so a lower delay setting trades against stability.</p>
+<p>People who build a DIY pipeline with SRT and a camera app often find the preview delay is the weak point. The same pipeline can be fine for a recording that you review later and awkward for framing yourself live.</p>
+<h2 id="cable">1. Use a cable if you can</h2>
+<p>USB removes the wireless link from the path, so it usually has less delay and fewer hiccups than Wi&#8209;Fi. Use a data cable, plug it straight into the Mac, and keep it away from hubs. If a cable is not an option, move to the next step.</p>
+<h2 id="wifi">2. Improve the Wi&#8209;Fi if you cannot</h2>
+<ul>
+<li>Use 5 GHz. It is usually faster and less crowded than 2.4 GHz.</li>
+<li>Keep the iPhone and Mac close to the router, with few walls between them.</li>
+<li>Do not run big downloads, cloud backups or video calls on the same network at the same time.</li>
+<li>Turn off VPNs on both devices while you shoot.</li>
+<li>If your router has a separate network for 5 GHz, join that one on both devices.</li>
+</ul>
+<h2 id="load">3. Lower the load on the phone and Mac</h2>
+<ul>
+<li>Close other apps on the iPhone. A hot phone also slows everything down, so keep it out of direct sun.</li>
+<li>Close heavy apps on the Mac, especially video editors and browsers with many tabs.</li>
+<li>Some camera apps let you choose a lower preview quality or a lower frame rate. A smaller picture is easier to carry, so check the settings of the app you use.</li>
+<li>Some stabilization modes add processing time to the live viewfinder in some apps. If you see delay on a tripod, try a lighter stabilization setting.</li>
+</ul>
+<h2 id="record">4. Record on the phone, not through the link</h2>
+<p>If the app records the video on the iPhone, the preview can be as rough as it likes and your file stays clean. If the recording is made from the streamed picture, any lag, compression and drop shows up in the file. This is the biggest reason to prefer apps that record on the phone.</p>
+<p>In CamBridge, the recording is always the real 4K file on the iPhone, and the Mac shows a lighter live monitor feed. So the delay affects what you see, not what you record.</p>
+<h2 id="cambridge">Try the same checks in CamBridge</h2>
+<ol class="gsteps">
+<li id="step-1"><h3>Pick the link</h3><p>Open the link menu in Studio. Choose Cable only for the lowest delay, or Wi&#8209;Fi only to test wireless, or Auto to let it decide.</p></li>
+<li id="step-2"><h3>Check by waving</h3><p>Wave a hand in front of the camera and watch the Mac. Compare cable and Wi&#8209;Fi yourself, since the result depends on your devices and network.</p></li>
+<li id="step-3"><h3>Use the preview for framing only</h3><p>Use the grid, level and focus click for setup. Judge sharpness from the recorded clip.</p></li>
+</ol>
+<p>I am not publishing delay numbers, because they depend on your cable, router and devices. Test on your own desk. For connection drops, see <a href="iphone-camera-keeps-disconnecting-from-mac.html">iPhone camera keeps disconnecting from Mac</a>.</p>
+<h2 id="limits">Limits to know about</h2>
+<p>No wireless preview is delay free. If you need to lip sync live audio to video on a call, use a webcam setup instead. CamBridge is not a webcam, and it is a free TestFlight beta that needs iOS 17 and macOS 14 or later. For calls, see <a href="iphone-as-webcam-mac.html">using your iPhone as a webcam on your Mac</a>.</p>
+<h2 id="faq">FAQ</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Is USB or Wi&#8209;Fi faster for the preview?</summary><p>USB usually has less delay because there is no wireless link. A 5 GHz Wi&#8209;Fi network near the router is the next best choice.</p></details>
+<details class="faq-item"><summary>Does preview delay affect my recorded video?</summary><p>Not when the app records on the iPhone. In CamBridge the file is recorded on the phone and the link carries only the live monitor.</p></details>
+<details class="faq-item"><summary>Why is my preview worse on 2.4 GHz?</summary><p>The 2.4 GHz band is crowded and slower for many homes. 5 GHz is usually better when you are close to the router.</p></details>
+<details class="faq-item"><summary>Will lowering resolution help?</summary><p>A smaller preview is easier to send, so it can help in apps that let you change it. It does not change the quality of the recording when the phone records the file.</p></details>
+</div>
+<section class="related" aria-labelledby="rel"><h2 id="rel">Keep reading</h2>
+<ul>
+<li><a href="iphone-camera-keeps-disconnecting-from-mac.html">iPhone camera keeps disconnecting from Mac: a USB and Wi&#8209;Fi checklist</a></li>
+<li><a href="see-iphone-camera-on-mac-while-recording.html">How to see your iPhone camera on your Mac while you record yourself</a></li>
+<li><a href="transfer-4k-iphone-video-to-mac-automatically.html">How to transfer 4K iPhone video to your Mac automatically</a></li>
+<li><a href="../index.html#why">What CamBridge does</a></li>
+<li><a href="../index.html#faq">CamBridge FAQ</a></li>
+</ul></section>
+<section class="cta-box"><h2>Try it with your own iPhone and Mac</h2><p>CamBridge is a free TestFlight beta. iPhone needs iOS 17 or later. Mac needs macOS 14 or later. No account, no cloud.</p><p class="cta-row"><a class="btn btn-primary" href="https://testflight.apple.com/join/Qc7sRP4t">Join the iPhone beta</a> <a class="btn btn-secondary" href="https://testflight.apple.com/join/65SqwXFX">Join the Mac beta</a></p></section>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M 68.4 31.3 A 26.4 26.4 0 1 0 68.4 68.7" fill="none" stroke="var(--accent)" stroke-width="10" stroke-linecap="round"/>
+        <path d="M 68.4 31.3 Q 84 50 68.4 68.7" fill="none" stroke="var(--accent-2)" stroke-width="6.5" stroke-linecap="round"/>
+        <circle cx="68.4" cy="31.3" r="6" fill="var(--accent-2)"/>
+        <circle cx="68.4" cy="68.7" r="6" fill="var(--accent-2)"/>
+        <circle cx="45.9" cy="50" r="9.5" fill="var(--ink)"/>
+      </svg>
+      <span class="brand-name">CamBridge</span>
+    </div>
+    <p class="footer-tagline">Your iPhone is already a cinema camera. Your Mac is already your studio. CamBridge connects them.</p>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="../index.html#why">Why CamBridge</a>
+      <a href="../index.html#how-it-works">How it works</a>
+      <a href="../compare/">Compare</a>
+      <a href="../guides/">Guides</a>
+      <a href="../blog/">Blog</a>
+      <a href="../index.html#faq">FAQ</a>
+      <a href="../index.html#updates">Updates</a>
+      <a href="../privacy.html">Privacy</a>
+    </nav>
+    <p class="footer-copy">CamBridge Camera + CamBridge Studio. Join the beta: <a href="https://testflight.apple.com/join/Qc7sRP4t">iPhone</a> · <a href="https://testflight.apple.com/join/65SqwXFX">Mac</a></p>
+  </div>
+</footer>
+<script src="../js/main.js?v=2"></script>
+<script src="../js/attribution.js?v=1"></script>
+<script src="../js/posthog.js?v=2"></script>
+<script src="../js/consent.js?v=5"></script>
+</body>
+</html>
