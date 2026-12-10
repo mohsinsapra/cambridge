@@ -769,3 +769,5 @@ body.home .stage .mac, body.home .stage .phone, body.home .stage .stage-arc { an
 .ph-flip { position: absolute; right: 1.6em; bottom: 3.1em; width: 3em; height: 3em; border-radius: 50%; background: rgba(20,22,30,.55); display: grid; place-items: center; }
 @container (max-width: 640px) { .vp-toast, .zoom, .vb-ico, .vp-tools { display: none; } }
 @media (max-width: 720px) { .mac-body { grid-template-columns: 1fr; } .vp-bar { gap: .5em; } .ph-cap, .ph-circ { display: none; } }
+.ph-gal { position: absolute; left: 1.6em; bottom: 3.1em; width: 3em; height: 3em; border-radius: .6em; border: .12em solid rgba(255,255,255,.55); background: linear-gradient(135deg, #6b5338, #2b3444); }
+.ph-bar { left: .7em; right: .7em; gap: .3em; } .ph-bar b { font-size: .78em; padding: 0 .65em; }
