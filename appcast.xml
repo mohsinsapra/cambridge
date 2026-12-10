@@ -3,6 +3,15 @@
     <channel>
         <title>CamBridge Studio</title>
         <item>
+            <title>1.6.0</title>
+            <pubDate>Thu, 10 Dec 2026 11:39:02 +0100</pubDate>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version — please update CamBridge Camera on your iPhone too:</p><p>• Best settings: one click sets your iPhone up for a talking video on a stand (4K, 30 fps, stabilization off, HDR off, auto focus, 0 EV).</p><p>• Teleprompter: scroll your script over the live view while you record.</p><p>• Instagram and TikTok safe zones: see where the app&#x27;s buttons and captions will cover your video.</p><p>• Creator tools group in the settings panel; the settings panel can go full screen and the main controls stay pinned.</p><p>• Zoom buttons follow your iPhone&#x27;s own lenses: 2x and 5x where your iPhone has them.</p><p>• Studio remembers your orientation and always starts in a normal window; the standby Wake button is clickable.</p><p>• No more keychain password prompt for the controller key.</p><p>Crash and error reports are sent anonymously so we can fix bugs faster.</p></body></html>]]></description>
+            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.6.0-build.33/CamBridge-Studio-1.6.0.zip" length="7575021" type="application/octet-stream" sparkle:edSignature="0dxyNyLNtylVTMOw5n+17P4xGbwWTVLuEa5RwBxqfqyGtpLIC1HwQtLx9Hmxt5cnw6IIGJRjUPazV+5vsKDGBg=="/>
+        </item>
+        <item>
             <title>1.5.9</title>
             <pubDate>Mon, 09 Nov 2026 12:34:51 +0100</pubDate>
             <sparkle:version>31</sparkle:version>
