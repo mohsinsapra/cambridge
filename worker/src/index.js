@@ -1,4 +1,5 @@
 import { ACQ_COLUMNS, sanitizeAcq } from "./attribution.js";
+import { handleFeedback } from "./feedback.js";
 
 const ALLOWED_ORIGINS = new Set([
 	"https://mohsin.se",
@@ -142,6 +143,10 @@ export default {
 				status: 200,
 				headers: { "Content-Type": "text/plain" },
 			});
+		}
+
+		if (url.pathname === "/feedback" && request.method === "POST") {
+			return handleFeedback(request, env);
 		}
 
 		if (url.pathname === "/" && request.method === "POST") {
