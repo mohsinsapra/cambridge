@@ -3,6 +3,15 @@
     <channel>
         <title>CamBridge Studio</title>
         <item>
+            <title>1.7.1</title>
+            <pubDate>Fri, 11 Dec 2026 19:30:08 +0100</pubDate>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• New rotate button icon (circular arrow) for switching the iPhone between portrait and landscape.</p><p>• Works with CamBridge for iPhone 1.6.1, where landscape is now upright on both sides, also with Portrait Orientation Lock on.</p></body></html>]]></description>
+            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.7.1-build.35/CamBridge-Studio-1.7.1.zip" length="7657138" type="application/octet-stream" sparkle:edSignature="2o7uME9jUnTHLDtnU8XU/W35TubSHcNw4+zZ7AYXVi1c8/NULNuFv2E8seDKWp6tzcDWJ+6bt2bCOQYkcIL3Cw=="/>
+        </item>
+        <item>
             <title>1.7.0</title>
             <pubDate>Thu, 10 Dec 2026 12:56:09 +0100</pubDate>
             <sparkle:version>34</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version — please update CamBridge Camera on your iPhone too:</p><p>• Best settings: one click sets your iPhone up for a talking video on a stand (4K, 30 fps, stabilization off, HDR off, auto focus, 0 EV).</p><p>• Teleprompter: scroll your script over the live view while you record.</p><p>• Instagram and TikTok safe zones: see where the app&#x27;s buttons and captions will cover your video.</p><p>• Creator tools group in the settings panel; the settings panel can go full screen and the main controls stay pinned.</p><p>• Zoom buttons follow your iPhone&#x27;s own lenses: 2x and 5x where your iPhone has them.</p><p>• Studio remembers your orientation and always starts in a normal window; the standby Wake button is clickable.</p><p>• No more keychain password prompt for the controller key.</p><p>Crash and error reports are sent anonymously so we can fix bugs faster.</p></body></html>]]></description>
             <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.6.0-build.33/CamBridge-Studio-1.6.0.zip" length="7575021" type="application/octet-stream" sparkle:edSignature="0dxyNyLNtylVTMOw5n+17P4xGbwWTVLuEa5RwBxqfqyGtpLIC1HwQtLx9Hmxt5cnw6IIGJRjUPazV+5vsKDGBg=="/>
-        </item>
-        <item>
-            <title>1.5.9</title>
-            <pubDate>Mon, 09 Nov 2026 12:34:51 +0100</pubDate>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>1.5.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<html><body style='font-family:-apple-system'><p>Small behind-the-scenes update:</p><p>• Anonymous usage statistics (the same events as before, e.g. a camera connecting or a recording starting) are now also sent to PostHog, hosted in the EU, so we can see which features matter most. No names, file names, recordings or other personal data are collected.</p><p>Crash and error reports are sent anonymously so we can fix bugs faster.</p></body></html>]]></description>
-            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.5.9-build.31/CamBridge-Studio-1.5.9.zip" length="7451514" type="application/octet-stream" sparkle:edSignature="c8CYwXJzoTewr5gswiEvjhCSqRPK+W9mDuhdkRXCprF53Ly/qAcE9QDCH4O6lj/iXlQ8WpOsH1xTIOkXljBiCw=="/>
         </item>
     </channel>
 </rss>
