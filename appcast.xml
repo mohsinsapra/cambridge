@@ -3,6 +3,15 @@
     <channel>
         <title>CamBridge Studio</title>
         <item>
+            <title>1.8.1</title>
+            <pubDate>Fri, 11 Dec 2026 21:17:33 +0100</pubDate>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• A completely new look: a calm, dark studio design across the whole app, with clearer controls, glass panels and a camera-style timecode.</p><p>• Same features, easier to use: cleaner camera screen, tidier settings and a step-by-step guide for connecting your iPhone and Mac.</p><p>Please report anything that looks off via TestFlight feedback.</p></body></html>]]></description>
+            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.8.1-build.36/CamBridge-Studio-1.8.1.zip" length="7729813" type="application/octet-stream" sparkle:edSignature="vsv3h3a1INDomdqWCYRFSlNLOfHUtiENDd16RK/HcYcMIevpRGaT8DJzDRiWi1PoyIZxU6f0iulKqGUsyXDDCQ=="/>
+        </item>
+        <item>
             <title>1.7.1</title>
             <pubDate>Fri, 11 Dec 2026 19:30:08 +0100</pubDate>
             <sparkle:version>35</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• Tell us how CamBridge is working for you: after a few finished recordings, CamBridge sometimes asks for a quick rating (1–5 stars and an optional note), at most once a week and never while recording or transferring. You can also send feedback anytime from Settings or the Help menu.</p><p>• Support CamBridge on Patreon: CamBridge is free and made by one person. You can now support its development from Settings or the Help menu, and a gentle reminder appears occasionally (at most three times, and never again once you&#x27;ve opened it).</p></body></html>]]></description>
             <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.7.0-build.34/CamBridge-Studio-1.7.0.zip" length="7657031" type="application/octet-stream" sparkle:edSignature="f7ixxMayvo9K3MJ8006GyiQObOcdu0m5kUP+424wwafuNZ5e6t4dZYriN/9rIjTVCHVyNadhCSbTrSWzWP1tAg=="/>
-        </item>
-        <item>
-            <title>1.6.0</title>
-            <pubDate>Thu, 10 Dec 2026 11:39:02 +0100</pubDate>
-            <sparkle:version>33</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version — please update CamBridge Camera on your iPhone too:</p><p>• Best settings: one click sets your iPhone up for a talking video on a stand (4K, 30 fps, stabilization off, HDR off, auto focus, 0 EV).</p><p>• Teleprompter: scroll your script over the live view while you record.</p><p>• Instagram and TikTok safe zones: see where the app&#x27;s buttons and captions will cover your video.</p><p>• Creator tools group in the settings panel; the settings panel can go full screen and the main controls stay pinned.</p><p>• Zoom buttons follow your iPhone&#x27;s own lenses: 2x and 5x where your iPhone has them.</p><p>• Studio remembers your orientation and always starts in a normal window; the standby Wake button is clickable.</p><p>• No more keychain password prompt for the controller key.</p><p>Crash and error reports are sent anonymously so we can fix bugs faster.</p></body></html>]]></description>
-            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.6.0-build.33/CamBridge-Studio-1.6.0.zip" length="7575021" type="application/octet-stream" sparkle:edSignature="0dxyNyLNtylVTMOw5n+17P4xGbwWTVLuEa5RwBxqfqyGtpLIC1HwQtLx9Hmxt5cnw6IIGJRjUPazV+5vsKDGBg=="/>
         </item>
     </channel>
 </rss>
