@@ -3,6 +3,15 @@
     <channel>
         <title>CamBridge Studio</title>
         <item>
+            <title>1.9.0</title>
+            <pubDate>Sat, 12 Dec 2026 19:47:11 +0100</pubDate>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• Mac mic recordings wait for their video: if the iPhone disconnects, the audio is kept and joined in sync when the clip arrives, even after a restart.</p><p>• Better reconnecting to the iPhone, and a clear message when local network access is off.</p><p>• Clear messages when the disk is full or a transfer cannot start, and no more freeze when choosing the footage folder.</p><p>• Many smaller stability fixes.</p><p>Please update the iPhone app too. Report anything that looks off via TestFlight feedback.</p></body></html>]]></description>
+            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.9.0-build.37/CamBridge-Studio-1.9.0.zip" length="7834403" type="application/octet-stream" sparkle:edSignature="rAKz+JCK7bPF1h3+nVnhhBvNVFCP4u0Xoexqwc/Fwh+Ssu71YDq6NjX85NkSugU+Sx84QqCBU2KPxZg1kTbvAw=="/>
+        </item>
+        <item>
             <title>1.8.1</title>
             <pubDate>Fri, 11 Dec 2026 21:17:33 +0100</pubDate>
             <sparkle:version>36</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• New rotate button icon (circular arrow) for switching the iPhone between portrait and landscape.</p><p>• Works with CamBridge for iPhone 1.6.1, where landscape is now upright on both sides, also with Portrait Orientation Lock on.</p></body></html>]]></description>
             <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.7.1-build.35/CamBridge-Studio-1.7.1.zip" length="7657138" type="application/octet-stream" sparkle:edSignature="2o7uME9jUnTHLDtnU8XU/W35TubSHcNw4+zZ7AYXVi1c8/NULNuFv2E8seDKWp6tzcDWJ+6bt2bCOQYkcIL3Cw=="/>
-        </item>
-        <item>
-            <title>1.7.0</title>
-            <pubDate>Thu, 10 Dec 2026 12:56:09 +0100</pubDate>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• Tell us how CamBridge is working for you: after a few finished recordings, CamBridge sometimes asks for a quick rating (1–5 stars and an optional note), at most once a week and never while recording or transferring. You can also send feedback anytime from Settings or the Help menu.</p><p>• Support CamBridge on Patreon: CamBridge is free and made by one person. You can now support its development from Settings or the Help menu, and a gentle reminder appears occasionally (at most three times, and never again once you&#x27;ve opened it).</p></body></html>]]></description>
-            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.7.0-build.34/CamBridge-Studio-1.7.0.zip" length="7657031" type="application/octet-stream" sparkle:edSignature="f7ixxMayvo9K3MJ8006GyiQObOcdu0m5kUP+424wwafuNZ5e6t4dZYriN/9rIjTVCHVyNadhCSbTrSWzWP1tAg=="/>
         </item>
     </channel>
 </rss>
