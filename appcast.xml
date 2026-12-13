@@ -3,6 +3,15 @@
     <channel>
         <title>CamBridge Studio</title>
         <item>
+            <title>1.9.1</title>
+            <pubDate>Sun, 13 Dec 2026 19:53:23 +0100</pubDate>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• Fixed: the camera list could be empty even though your iPhone was found. It was drawn above the top of the window. Your iPhone now shows in the sidebar again.</p><p>• The window content fits the window at every size.</p><p>• Anonymous counts of whether the iPhone and Mac connect and whether clips arrive, so we can find and fix connection problems. No names, files or personal data.</p><p>Report anything that looks off via TestFlight feedback.</p></body></html>]]></description>
+            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.9.1-build.38/CamBridge-Studio-1.9.1.zip" length="7850239" type="application/octet-stream" sparkle:edSignature="gnjniBKzY/F6C2HnkMN0aMktC/SCnfuxQFpPTs0Kim/AyKgldr3c7k/Peu9oAHZ0CEqcmTohMhb1/i6v3h5LDQ=="/>
+        </item>
+        <item>
             <title>1.9.0</title>
             <pubDate>Sat, 12 Dec 2026 19:47:11 +0100</pubDate>
             <sparkle:version>37</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• A completely new look: a calm, dark studio design across the whole app, with clearer controls, glass panels and a camera-style timecode.</p><p>• Same features, easier to use: cleaner camera screen, tidier settings and a step-by-step guide for connecting your iPhone and Mac.</p><p>Please report anything that looks off via TestFlight feedback.</p></body></html>]]></description>
             <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.8.1-build.36/CamBridge-Studio-1.8.1.zip" length="7729813" type="application/octet-stream" sparkle:edSignature="vsv3h3a1INDomdqWCYRFSlNLOfHUtiENDd16RK/HcYcMIevpRGaT8DJzDRiWi1PoyIZxU6f0iulKqGUsyXDDCQ=="/>
-        </item>
-        <item>
-            <title>1.7.1</title>
-            <pubDate>Fri, 11 Dec 2026 19:30:08 +0100</pubDate>
-            <sparkle:version>35</sparkle:version>
-            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• New rotate button icon (circular arrow) for switching the iPhone between portrait and landscape.</p><p>• Works with CamBridge for iPhone 1.6.1, where landscape is now upright on both sides, also with Portrait Orientation Lock on.</p></body></html>]]></description>
-            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.7.1-build.35/CamBridge-Studio-1.7.1.zip" length="7657138" type="application/octet-stream" sparkle:edSignature="2o7uME9jUnTHLDtnU8XU/W35TubSHcNw4+zZ7AYXVi1c8/NULNuFv2E8seDKWp6tzcDWJ+6bt2bCOQYkcIL3Cw=="/>
         </item>
     </channel>
 </rss>
