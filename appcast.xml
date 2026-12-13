@@ -3,6 +3,15 @@
     <channel>
         <title>CamBridge Studio</title>
         <item>
+            <title>1.9.2</title>
+            <pubDate>Sun, 13 Dec 2026 20:07:58 +0100</pubDate>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• Fixed: after the iPhone slept in standby, waking it could drop the connection and stop a clip that was being sent to your Mac.</p><p>• Fixed: the camera list could be empty even though your iPhone was found. Your iPhone shows in the sidebar again.</p><p>• Anonymous counts of whether the iPhone and Mac connect and whether clips arrive, so we can find and fix connection problems. No names, files or personal data.</p><p>Report anything that looks off via TestFlight feedback.</p></body></html>]]></description>
+            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.9.2-build.39/CamBridge-Studio-1.9.2.zip" length="7850556" type="application/octet-stream" sparkle:edSignature="v0Ngtnj9vn20E/ZmEZ6JJukFNvbzrXf7EyH/j2974Y7lYaoOfIUBTp4L5arf26CjxXZ7tUhY2BN5eQBK2AGJDA=="/>
+        </item>
+        <item>
             <title>1.9.1</title>
             <pubDate>Sun, 13 Dec 2026 19:53:23 +0100</pubDate>
             <sparkle:version>38</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• Mac mic recordings wait for their video: if the iPhone disconnects, the audio is kept and joined in sync when the clip arrives, even after a restart.</p><p>• Better reconnecting to the iPhone, and a clear message when local network access is off.</p><p>• Clear messages when the disk is full or a transfer cannot start, and no more freeze when choosing the footage folder.</p><p>• Many smaller stability fixes.</p><p>Please update the iPhone app too. Report anything that looks off via TestFlight feedback.</p></body></html>]]></description>
             <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.9.0-build.37/CamBridge-Studio-1.9.0.zip" length="7834403" type="application/octet-stream" sparkle:edSignature="rAKz+JCK7bPF1h3+nVnhhBvNVFCP4u0Xoexqwc/Fwh+Ssu71YDq6NjX85NkSugU+Sx84QqCBU2KPxZg1kTbvAw=="/>
-        </item>
-        <item>
-            <title>1.8.1</title>
-            <pubDate>Fri, 11 Dec 2026 21:17:33 +0100</pubDate>
-            <sparkle:version>36</sparkle:version>
-            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• A completely new look: a calm, dark studio design across the whole app, with clearer controls, glass panels and a camera-style timecode.</p><p>• Same features, easier to use: cleaner camera screen, tidier settings and a step-by-step guide for connecting your iPhone and Mac.</p><p>Please report anything that looks off via TestFlight feedback.</p></body></html>]]></description>
-            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.8.1-build.36/CamBridge-Studio-1.8.1.zip" length="7729813" type="application/octet-stream" sparkle:edSignature="vsv3h3a1INDomdqWCYRFSlNLOfHUtiENDd16RK/HcYcMIevpRGaT8DJzDRiWi1PoyIZxU6f0iulKqGUsyXDDCQ=="/>
         </item>
     </channel>
 </rss>
