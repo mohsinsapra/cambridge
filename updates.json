@@ -1,14 +1,14 @@
 {
   "ios": {
-    "version": "1.4.3",
-    "build": 53,
+    "version": "1.8.1",
+    "build": 71,
     "url": "https://testflight.apple.com/join/Qc7sRP4t",
-    "notes": "New photo gallery, Dim iPhone now from the Mac, grouped settings with search, and a fix for a crash when pressing Record."
+    "notes": "Steadier recording and reconnecting, no more short freezes, and the camera starts by itself when you come back to the app."
   },
   "mac": {
-    "version": "1.5.1",
-    "build": 23,
+    "version": "1.9.2",
+    "build": 39,
     "url": "https://testflight.apple.com/join/65SqwXFX",
-    "notes": "Dim iPhone now, Mirror live view, and a layout that fits small windows."
+    "notes": "Your iPhone shows in the sidebar again, and the connection no longer drops when the iPhone wakes from standby."
   }
 }
