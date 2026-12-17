@@ -80,3 +80,53 @@
     });
   });
 })();
+
+// download_click: one PostHog event for every download link on every page.
+// Uses the page's own PostHog (js/posthog.js), so it follows the consent
+// choice: nothing is sent after Decline (PostHog is not loaded then) and
+// nothing on local previews. The product=cambridge property is already set.
+(function () {
+  var TESTFLIGHT = { 'Qc7sRP4t': 'ios', '65SqwXFX': 'mac' };
+
+  function classify(href) {
+    if (!href) return null;
+    var m = href.match(/testflight\.apple\.com\/join\/([A-Za-z0-9]+)/);
+    if (m) return TESTFLIGHT[m[1]] ? { platform: TESTFLIGHT[m[1]], target: 'testflight' } : null;
+    if (/\.zip(\?|#|$)/i.test(href)) return { platform: 'mac', target: 'zip' };
+    if (/\.dmg(\?|#|$)/i.test(href)) return { platform: 'mac', target: 'dmg' };
+    if (/install\.sh(\?|#|$)/i.test(href)) return { platform: 'mac', target: 'install_sh' };
+    return null;
+  }
+
+  function placement(el) {
+    var tagged = el.closest('[data-placement]');
+    if (tagged) return tagged.getAttribute('data-placement');
+    if (el.closest('.hero')) return 'hero';
+    if (el.closest('footer, .site-footer')) return 'footer';
+    if (el.closest('header, .site-header')) return 'header';
+    return 'section';
+  }
+
+  function send(props) {
+    var ph = window.posthog;
+    if (!ph || typeof ph.capture !== 'function') return;
+    try {
+      if (typeof ph.has_opted_out_capturing === 'function' && ph.has_opted_out_capturing()) return;
+      // sendBeacon so the event survives the page navigating away
+      ph.capture('download_click', props, { transport: 'sendBeacon' });
+    } catch (e) {}
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var copy = t.closest('[data-copy="installCmd"]');
+    if (copy) { send({ platform: 'mac', target: 'install_sh', placement: placement(copy) }); return; }
+    var a = t.closest('a[href]');
+    if (!a) return;
+    var kind = classify(a.getAttribute('href'));
+    if (!kind) return;
+    kind.placement = placement(a);
+    send(kind);
+  }, true);
+})();

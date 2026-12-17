@@ -13,11 +13,11 @@
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0a1428" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)">
-<script>document.documentElement.classList.add("js")</script>
+<script>(function(n,c){c.add("js");var u=n.userAgent||"";c.add(/iPhone|iPod|iPad|Android/.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1)?"ua-mobile":"ua-desktop")})(navigator,document.documentElement.classList)</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@800;900&display=swap">
-<link rel="stylesheet" href="css/style.css?v=17">
+<link rel="stylesheet" href="css/style.css?v=18">
 
 <!-- Open Graph -->
 <meta property="og:title" content="CamBridge — Remote control your iPhone camera from your Mac">
@@ -212,7 +212,7 @@
       <a href="#how-it-works">How it works</a>
       <a href="blog/">Blog</a>
       <a href="#faq">FAQ</a>
-      <a class="nav-cta" data-beta="ios" href="https://testflight.apple.com/join/Qc7sRP4t">Join the beta</a>
+      <a class="nav-cta" href="#get-beta">Get the apps</a>
     </nav>
   </div>
 </header>
@@ -225,13 +225,32 @@
       <p class="hero-eyebrow"><svg aria-hidden="true"><use href="#i-phone"/></svg>Free public beta on TestFlight &middot; iPhone + Mac</p>
       <h1 class="hero-title" id="hero-title"><span class="h1-a">Your iPhone is already a cinema camera.</span> <span class="h1-grad">Bridge it to your Mac.</span></h1>
       <p class="hero-pitch">See the shot big, control every setting from your desk, and get real 4K footage back on your Mac automatically. Wi‑Fi or a cable, no accounts.</p>
-      <div class="cta-row">
-        <!-- TESTFLIGHT_IOS_URL -->
-        <a class="btn btn-primary" data-beta="ios" href="https://testflight.apple.com/join/Qc7sRP4t"><svg class="btn-ico" aria-hidden="true"><use href="#i-phone"/></svg>Join the iPhone beta</a>
-        <!-- TESTFLIGHT_MAC_URL -->
-        <a class="btn btn-secondary" data-beta="mac" href="https://testflight.apple.com/join/65SqwXFX"><svg class="btn-ico" aria-hidden="true"><use href="#i-mac"/></svg>Join the Mac beta</a>
+      <div class="dl" data-placement="hero">
+        <div class="dl-desktop">
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/mohsinsapra/cambridge/releases/latest/download/CamBridge-Studio.zip"><svg class="btn-ico" aria-hidden="true"><use href="#i-mac"/></svg>Download for Mac</a>
+            <!-- TESTFLIGHT_MAC_URL -->
+            <a class="btn btn-secondary" data-beta="mac" href="https://testflight.apple.com/join/65SqwXFX"><svg class="btn-ico" aria-hidden="true"><use href="#i-mac"/></svg>Mac beta on TestFlight</a>
+          </div>
+          <div class="dl-qr">
+            <img src="media/qr-iphone-beta.svg" width="92" height="92" alt="QR code that opens the CamBridge iPhone beta on TestFlight">
+            <p><strong>Scan with your iPhone</strong>to join the iPhone beta</p>
+          </div>
+        </div>
+        <div class="dl-mobile">
+          <div class="cta-row">
+            <!-- TESTFLIGHT_IOS_URL -->
+            <a class="btn btn-primary" data-beta="ios" href="https://testflight.apple.com/join/Qc7sRP4t"><svg class="btn-ico" aria-hidden="true"><use href="#i-phone"/></svg>Join the iPhone beta</a>
+          </div>
+          <p class="dl-hint"><svg aria-hidden="true"><use href="#i-mac"/></svg><span>Then open <strong>mohsin.se/cambridge</strong> on your Mac to get the Mac app.</span></p>
+        </div>
+        <ol class="dl-steps">
+          <li><span>Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> on your iPhone</span></li>
+          <li>Join the beta</li>
+          <li>Open both apps on the same Wi&#8209;Fi or with a cable</li>
+        </ol>
+        <p class="cta-note">Free beta &nbsp;·&nbsp; iOS 17 or later &nbsp;·&nbsp; macOS 14 or later</p>
       </div>
-      <p class="cta-note">TestFlight &nbsp;·&nbsp; iOS 17 or later &nbsp;·&nbsp; macOS 14 or later</p>
     </div>
 
     <div class="wrap">
@@ -439,11 +458,30 @@
     <div class="wrap"><div class="get-inner">
       <h2 id="get-title">Try it on your own desk.</h2>
       <p class="lead">Free while it's in beta. Install the iPhone app and the Mac app, open both on the same Wi‑Fi (or connect a cable), and you're shooting.</p>
-      <div class="cta-row cta-row--center">
-        <a class="btn btn-primary" data-beta="ios" href="https://testflight.apple.com/join/Qc7sRP4t"><svg class="btn-ico" aria-hidden="true"><use href="#i-phone"/></svg>Join the iPhone beta</a>
-        <a class="btn btn-secondary" data-beta="mac" href="https://testflight.apple.com/join/65SqwXFX"><svg class="btn-ico" aria-hidden="true"><use href="#i-mac"/></svg>Join the Mac beta</a>
+      <div class="dl" data-placement="section">
+        <div class="dl-desktop">
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/mohsinsapra/cambridge/releases/latest/download/CamBridge-Studio.zip"><svg class="btn-ico" aria-hidden="true"><use href="#i-mac"/></svg>Download for Mac</a>
+            <a class="btn btn-secondary" data-beta="mac" href="https://testflight.apple.com/join/65SqwXFX"><svg class="btn-ico" aria-hidden="true"><use href="#i-mac"/></svg>Mac beta on TestFlight</a>
+          </div>
+          <div class="dl-qr">
+            <img src="media/qr-iphone-beta.svg" width="92" height="92" alt="QR code that opens the CamBridge iPhone beta on TestFlight">
+            <p><strong>Scan with your iPhone</strong>to join the iPhone beta</p>
+          </div>
+        </div>
+        <div class="dl-mobile">
+          <div class="cta-row">
+            <a class="btn btn-primary" data-beta="ios" href="https://testflight.apple.com/join/Qc7sRP4t"><svg class="btn-ico" aria-hidden="true"><use href="#i-phone"/></svg>Join the iPhone beta</a>
+          </div>
+          <p class="dl-hint"><svg aria-hidden="true"><use href="#i-mac"/></svg><span>Then open <strong>mohsin.se/cambridge</strong> on your Mac to get the Mac app.</span></p>
+        </div>
+        <ol class="dl-steps">
+          <li><span>Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a> on your iPhone</span></li>
+          <li>Join the beta</li>
+          <li>Open both apps on the same Wi&#8209;Fi or with a cable</li>
+        </ol>
+        <p class="cta-note">Free beta &nbsp;·&nbsp; iPhone: iOS 17 or later &nbsp;·&nbsp; Mac: macOS 14 or later, Apple silicon or Intel</p>
       </div>
-      <p class="cta-note">TestFlight &nbsp;·&nbsp; iPhone: iOS 17 or later &nbsp;·&nbsp; Mac: macOS 14 or later, Apple silicon or Intel</p>
     </div>
     </div>
   </section>
@@ -582,7 +620,7 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=4"></script>
+<script src="js/main.js?v=5"></script>
 <script src="js/attribution.js?v=1"></script>
 <script src="js/posthog.js?v=2"></script>
 <script src="js/consent.js?v=5"></script>
