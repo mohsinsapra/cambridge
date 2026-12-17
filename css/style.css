@@ -771,3 +771,40 @@ body.home .stage .mac, body.home .stage .phone, body.home .stage .stage-arc { an
 @media (max-width: 720px) { .mac-body { grid-template-columns: 1fr; } .vp-bar { gap: .5em; } .ph-cap, .ph-circ { display: none; } }
 .ph-gal { position: absolute; left: 1.6em; bottom: 3.1em; width: 3em; height: 3em; border-radius: .6em; border: .12em solid rgba(255,255,255,.55); background: linear-gradient(135deg, #6b5338, #2b3444); }
 .ph-bar { left: .7em; right: .7em; gap: .3em; } .ph-bar b { font-size: .78em; padding: 0 .65em; }
+
+/* Device-aware download block (hero, get-beta, guide CTA boxes).
+   Without JS a touch-only device gets the iPhone variant via the media query;
+   the inline <head> script adds ua-mobile / ua-desktop before first paint so
+   iPads that report a Mac user agent are also handled. No layout shift. */
+.dl { display: flex; flex-direction: column; align-items: center; gap: 1.1rem; }
+.dl-desktop { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem 1.5rem; }
+.dl-mobile { display: none; flex-direction: column; align-items: center; gap: .85rem; }
+@media (hover: none) and (pointer: coarse) {
+  .dl-desktop { display: none; }
+  .dl-mobile { display: flex; }
+}
+html.ua-mobile .dl-desktop { display: none; }
+html.ua-mobile .dl-mobile { display: flex; }
+html.ua-desktop .dl-desktop { display: flex; }
+html.ua-desktop .dl-mobile { display: none; }
+.dl .cta-row { margin: 0; }
+.dl-qr { display: flex; align-items: center; gap: .85rem; padding: .55rem 1rem .55rem .55rem; text-align: left; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 1.1rem; }
+.dl-qr img { flex: none; width: 92px; height: 92px; padding: 5px; background: #fff; border-radius: .6rem; }
+.dl-qr p { margin: 0; max-width: 11.5em; font-size: .88rem; line-height: 1.35; color: var(--ink-dim); }
+.dl-qr strong { display: block; font-size: .98rem; color: var(--ink); }
+.dl-hint { display: inline-flex; align-items: center; gap: .5rem; margin: 0; max-width: 26rem; text-align: left; font-size: .95rem; line-height: 1.4; color: var(--ink-dim); }
+.dl-hint svg { width: 1.15rem; height: 1.15rem; flex: none; }
+.dl-hint strong { color: var(--ink); }
+.dl ol.dl-steps:not(.gsteps) { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem 1.25rem; margin: 0; padding: 0; list-style: none; counter-reset: dl-step; font-size: .92rem; color: var(--ink-dim); max-width: none; }
+.dl .dl-steps li { display: inline-flex; align-items: center; gap: .45rem; margin: 0; padding: 0; counter-increment: dl-step; }
+.dl .dl-steps li::before { content: counter(dl-step); display: inline-grid; place-items: center; flex: none; width: 1.45rem; height: 1.45rem; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--line-strong); color: var(--ink); font-size: .78rem; font-weight: 700; }
+.dl .dl-steps a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 2px; }
+.dl .cta-note { margin: 0; }
+.dl--start { align-items: flex-start; margin-top: 1rem; }
+.dl--start .dl-desktop, .dl--start .dl-steps { justify-content: flex-start; }
+.dl--start .dl-mobile { align-items: flex-start; }
+@media (max-width: 560px) {
+  .dl-mobile, .dl-mobile .cta-row { width: 100%; }
+  .dl ol.dl-steps:not(.gsteps) { flex-direction: column; align-items: flex-start; align-self: center; text-align: left; }
+  .dl--start ol.dl-steps:not(.gsteps) { align-self: flex-start; }
+}
