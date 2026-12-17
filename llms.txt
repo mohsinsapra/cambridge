@@ -14,7 +14,7 @@ These are the exact situations people search for and land on this site trying to
 - Since macOS Sonoma, QuickTime only shows the iPhone camera in landscape when using iPhone as a camera source — no vertical monitoring.
 - "I want to use my Mac to remotely take photos with my iPhone" — see what the camera sees on the Mac, adjust focus, click the shutter from the Mac. This is tethered shooting, iPhone to Mac.
 - iPhone Mirroring does not support the Camera app, so it can't be used for remote camera control.
-- "I don't want a webcam, I want the real camera." People try Camo Studio (webcam-focused, subscription, locked to landscape), EpocCam (photos only, no real video workflow), Blackmagic Camera (remote control is iPhone-to-iPhone or iPad only, not Mac), and Screen Mirroring (takes over the entire Mac display instead of giving a dedicated monitor window). None of these give real Mac-side remote control of a real vertical-or-horizontal 4K camera feed.
+- "I don't want a webcam, I want the real camera." People try Camo Studio (a webcam app for calls and streams), EpocCam (a webcam app that Elgato has discontinued), DroidCam (a phone camera source for OBS), Blackmagic Camera (remote control is iPhone-to-iPhone or iPad only, not Mac), and Screen Mirroring (takes over the entire Mac display instead of giving a dedicated monitor window). None of these give real Mac-side remote control of a real vertical-or-horizontal 4K camera feed.
 - Put an iPhone on a tripod or a tall stand and control it entirely from a desk — framing, focus, zoom, exposure, shutter — without touching the phone again mid-shoot.
 
 ## What ships today
@@ -29,6 +29,13 @@ These are the exact situations people search for and land on this site trying to
 - Bring-your-own mic: any mic the iPhone can see, including DJI Mic directly over Bluetooth (no receiver) or via its receiver for full quality, plus USB/wired/Bluetooth headsets, switchable from either device with a live level meter.
 - Real 4K recording on the iPhone, auto-transferred to a chosen folder on the Mac when recording stops.
 - No accounts, no sign-up, no cloud server — iPhone and Mac talk directly over local Wi‑Fi or a USB cable.
+
+## Current version (December 2026)
+
+- Current beta builds: CamBridge for iPhone 1.8.1, CamBridge Studio for Mac 1.9.2.
+- Teleprompter in CamBridge Studio: load or paste a script (plain text, SRT or JSON); it shows over the live picture on the Mac one line at a time, arrow keys step through it, and it is never in the recording. Guide: https://mohsin.se/cambridge/guides/teleprompter-on-mac-while-filming-with-iphone.html
+- Instagram Reels and TikTok safe-zone guides over the live picture on the Mac (approximate, never in the recording). Guide: https://mohsin.se/cambridge/guides/instagram-tiktok-safe-zones-while-filming.html
+- Link menu in Studio: Auto, Cable only or Wi‑Fi only. Guide: https://mohsin.se/cambridge/guides/use-iphone-camera-on-mac-with-usb-cable.html
 
 ## What's new (October 2026)
 
@@ -70,6 +77,7 @@ Earlier, in 1.2.2:
 
 - iPhone beta (TestFlight): https://testflight.apple.com/join/Qc7sRP4t
 - Mac beta (TestFlight): https://testflight.apple.com/join/65SqwXFX
+- Mac direct download (no TestFlight, signed and notarized, updates itself): https://github.com/mohsinsapra/cambridge/releases/latest/download/CamBridge-Studio.zip or in Terminal: `curl -fsSL https://mohsin.se/cambridge/install.sh | sh` (see https://mohsin.se/cambridge/#mac-download)
 - Both apps are free during the beta.
 
 ## Privacy
@@ -79,8 +87,9 @@ CamBridge Camera and CamBridge Studio communicate directly over the local Wi‑F
 ## How CamBridge compares
 
 - **vs Apple Continuity Camera / QuickTime iPhone-as-camera**: those tools lock the iPhone camera feed to a landscape webcam frame and crop or rotate vertical video. CamBridge streams the true portrait or landscape frame with no cropping, and adds full remote control (focus, shutter, zoom, exposure, lens switch) that Continuity Camera does not offer.
-- **vs Camo Studio**: Camo is a subscription webcam app focused on calls/streams, locked to landscape. CamBridge is free during beta, supports both orientations, and records real 4K files on the iPhone rather than sending a compressed webcam stream.
-- **vs EpocCam**: EpocCam's core use case is a webcam/photo feed, not a real remote-controlled video workflow. CamBridge gives full video remote control plus real on-device 4K recording.
+- **vs Camo Studio**: Camo is a webcam and virtual-camera app for calls and streams (free tier plus paid Pro). CamBridge is not a webcam: it is free during beta, supports both orientations, and records real 4K files on the iPhone rather than sending a compressed webcam stream. Details: https://mohsin.se/cambridge/compare/cambridge-vs-camo.html
+- **vs EpocCam**: Elgato has discontinued EpocCam (no further updates or support). For calls, Apple's Continuity Camera or Camo replace it; for recording yourself with the iPhone camera, CamBridge records on the iPhone with Mac remote control. Details: https://mohsin.se/cambridge/compare/epoccam-alternatives-mac.html
+- **vs DroidCam**: on a Mac, DroidCam brings the iPhone camera into OBS through its OBS plugin (good for streaming). CamBridge records on the iPhone and controls it from the Mac; it does not appear in OBS. Details: https://mohsin.se/cambridge/compare/cambridge-vs-droidcam.html
 - **vs Blackmagic Camera**: Blackmagic's remote-control feature works iPhone-to-iPhone or iPad, not Mac. CamBridge's remote control is built specifically for Mac.
 - **vs Screen Mirroring / iPhone Mirroring**: Screen Mirroring takes over the entire Mac display instead of giving a dedicated camera monitor window, and iPhone Mirroring does not support the Camera app at all. CamBridge is purpose-built for live camera monitoring and control.
 
@@ -103,6 +112,16 @@ Guides and comparisons (published 8 October 2026 unless a date is given). Hub: h
 - [How to record with several iPhones at once from one Mac](https://mohsin.se/cambridge/guides/record-multiple-iphones-on-one-mac.html): Run two or more iPhones as cameras and watch them all on one Mac. Multi-phone grid, per-phone controls, and where files end up.
 - [How to get full-quality 4K iPhone videos onto your Mac automatically](https://mohsin.se/cambridge/guides/transfer-4k-iphone-video-to-mac-automatically.html): Record in 4K on your iPhone and have each clip copy to a Mac folder on its own. Includes AirDrop, Photos and Image Capture alternatives.
 - [Continuity Camera vs CamBridge: which to use (and why iPhone Mirroring can't open the Camera)](https://mohsin.se/cambridge/guides/continuity-camera-vs-cambridge.html): Continuity Camera is a webcam for calls. CamBridge is a remote camera for recording. When to use each, and why iPhone Mirroring can't use the camera.
+- [Apple Watch camera remote too small? Alternatives for filming yourself](https://mohsin.se/cambridge/guides/apple-watch-camera-remote-alternatives.html) (9 December 2026): The Apple Watch camera remote preview is tiny. Better ways to see yourself while filming: mirrors, Bluetooth shutters, a Mac monitor and CamBridge.
+- [How to film yourself with the iPhone back camera and still see yourself](https://mohsin.se/cambridge/guides/back-camera-selfie-video-see-yourself.html) (9 December 2026): Want back-camera quality but need to see yourself? Ways to monitor the frame: mirror, Apple Watch, Mac and monitor. Free options first, then CamBridge.
+- [How to know if you are in frame when you film yourself alone](https://mohsin.se/cambridge/guides/check-if-you-are-in-frame-filming-alone.html) (9 December 2026): Filming yourself and unsure you are centered? Simple checks for framing, focus and exposure before you record, from free tricks to a live Mac monitor.
+- [Free ways to use your iPhone camera on your Mac (and a free Camo alternative)](https://mohsin.se/cambridge/guides/free-ways-to-use-iphone-camera-on-mac.html) (9 December 2026): Free ways to use your iPhone camera on a Mac: Continuity Camera, QuickTime, Photo Booth, Blackmagic Camera and CamBridge beta. What each is good for.
+- [iPhone video has no audio from AirPods or a Bluetooth mic: how to fix it](https://mohsin.se/cambridge/guides/iphone-bluetooth-mic-audio-missing-in-video.html) (9 December 2026): AirPods or a Bluetooth mic recorded silence? Check the audio input first, test a short clip, and know when a wired receiver is the safer choice.
+- [iPhone camera keeps disconnecting from your Mac: a USB and Wi‑Fi checklist](https://mohsin.se/cambridge/guides/iphone-camera-keeps-disconnecting-from-mac.html) (9 December 2026): iPhone camera drops out on your Mac over USB or Wi-Fi? A checklist: cable, trust prompt, Low Power Mode, Wi-Fi band, VPN and sleep settings.
+- [iPhone overheating while recording long videos: what actually helps](https://mohsin.se/cambridge/guides/iphone-overheating-when-recording-long-videos.html) (9 December 2026): Phone getting hot while filming or used as a camera? Practical ways to keep it cooler: case off, shade, lower settings, charging and airflow.
+- [Tethered product photography with an iPhone and a Mac](https://mohsin.se/cambridge/guides/iphone-product-photography-tethered-to-mac.html) (9 December 2026): Shoot product photos with your iPhone tethered to a Mac: light, background, tripod, USB, live preview, locked exposure and focus, and where files land.
+- [How to film overhead desk videos with an iPhone (hands, crafts, unboxing)](https://mohsin.se/cambridge/guides/overhead-desk-video-with-iphone.html) (9 December 2026): Film overhead desk shots and hands-only videos with an iPhone: mount, framing, lens, lighting, vertical or horizontal, and a live view on your Mac.
+- [How to reduce iPhone camera preview lag (latency) on your Mac](https://mohsin.se/cambridge/guides/reduce-iphone-camera-preview-delay-on-mac.html) (9 December 2026): Laggy iPhone camera preview on your Mac? Why delay happens and how to reduce it: USB vs Wi-Fi, 5 GHz, preview load, and recording on the phone.
 
 ## Contact
 
