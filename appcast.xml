@@ -3,6 +3,15 @@
     <channel>
         <title>CamBridge Studio</title>
         <item>
+            <title>1.9.3</title>
+            <pubDate>Fri, 18 Dec 2026 22:33:55 +0100</pubDate>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• A one-time hint above Record says the full-quality clip is saved on your Mac.</p><p>• If no iPhone is found, you now see a QR code to get the iPhone app, and a checklist after one minute.</p><p>Report anything that looks off via TestFlight feedback.</p></body></html>]]></description>
+            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.9.3-build.40/CamBridge-Studio-1.9.3.zip" length="7901041" type="application/octet-stream" sparkle:edSignature="ni6L/LI1jx97lyg+09OTUcGLh5M9gBHLMh1vePq1xKMCq5v6aYTJL8OoEtm8uJ8sQ6JAYiClJaKbkY7Kzu+UBg=="/>
+        </item>
+        <item>
             <title>1.9.2</title>
             <pubDate>Sun, 13 Dec 2026 20:07:58 +0100</pubDate>
             <sparkle:version>39</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• Fixed: the camera list could be empty even though your iPhone was found. It was drawn above the top of the window. Your iPhone now shows in the sidebar again.</p><p>• The window content fits the window at every size.</p><p>• Anonymous counts of whether the iPhone and Mac connect and whether clips arrive, so we can find and fix connection problems. No names, files or personal data.</p><p>Report anything that looks off via TestFlight feedback.</p></body></html>]]></description>
             <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.9.1-build.38/CamBridge-Studio-1.9.1.zip" length="7850239" type="application/octet-stream" sparkle:edSignature="gnjniBKzY/F6C2HnkMN0aMktC/SCnfuxQFpPTs0Kim/AyKgldr3c7k/Peu9oAHZ0CEqcmTohMhb1/i6v3h5LDQ=="/>
-        </item>
-        <item>
-            <title>1.9.0</title>
-            <pubDate>Sat, 12 Dec 2026 19:47:11 +0100</pubDate>
-            <sparkle:version>37</sparkle:version>
-            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<html><body style='font-family:-apple-system'><p>New in this version:</p><p>• Mac mic recordings wait for their video: if the iPhone disconnects, the audio is kept and joined in sync when the clip arrives, even after a restart.</p><p>• Better reconnecting to the iPhone, and a clear message when local network access is off.</p><p>• Clear messages when the disk is full or a transfer cannot start, and no more freeze when choosing the footage folder.</p><p>• Many smaller stability fixes.</p><p>Please update the iPhone app too. Report anything that looks off via TestFlight feedback.</p></body></html>]]></description>
-            <enclosure url="https://github.com/mohsinsapra/cambridge/releases/download/studio-v1.9.0-build.37/CamBridge-Studio-1.9.0.zip" length="7834403" type="application/octet-stream" sparkle:edSignature="rAKz+JCK7bPF1h3+nVnhhBvNVFCP4u0Xoexqwc/Fwh+Ssu71YDq6NjX85NkSugU+Sx84QqCBU2KPxZg1kTbvAw=="/>
         </item>
     </channel>
 </rss>
