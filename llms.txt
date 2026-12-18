@@ -32,7 +32,7 @@ These are the exact situations people search for and land on this site trying to
 
 ## Current version (December 2026)
 
-- Current beta builds: CamBridge for iPhone 1.8.1, CamBridge Studio for Mac 1.9.2.
+- Current beta builds: CamBridge for iPhone 1.8.1, CamBridge Studio for Mac 1.9.3.
 - Teleprompter in CamBridge Studio: load or paste a script (plain text, SRT or JSON); it shows over the live picture on the Mac one line at a time, arrow keys step through it, and it is never in the recording. Guide: https://mohsin.se/cambridge/guides/teleprompter-on-mac-while-filming-with-iphone.html
 - Instagram Reels and TikTok safe-zone guides over the live picture on the Mac (approximate, never in the recording). Guide: https://mohsin.se/cambridge/guides/instagram-tiktok-safe-zones-while-filming.html
 - Link menu in Studio: Auto, Cable only or Wi‑Fi only. Guide: https://mohsin.se/cambridge/guides/use-iphone-camera-on-mac-with-usb-cable.html
